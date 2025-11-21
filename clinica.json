@@ -1,0 +1,119 @@
+{
+  "pacientes": [
+    {
+      "id": 1,
+      "nombre": "angela",
+      "edad": 18,
+      "identificacion": "12345678",
+      "telefono": "3122222239"
+    },
+    {
+      "id": 2,
+      "nombre": "juan",
+      "edad": 18,
+      "identificacion": "1059",
+      "telefono": "3122222239"
+    },
+    {
+      "id": 3,
+      "nombre": "juan",
+      "edad": 18,
+      "identificacion": "1059",
+      "telefono": "3122222239"
+    },
+    {
+      "id": 4,
+      "nombre": "juan ",
+      "edad": 18,
+      "identificacion": "1059238733",
+      "telefono": "3122222239"
+    },
+    {
+      "id": 5,
+      "nombre": "juan david collazos",
+      "edad": 18,
+      "identificacion": "1059238733",
+      "telefono": "3122222239"
+    },
+    {
+      "id": 6,
+      "nombre": "juan collazos",
+      "edad": 18,
+      "identificacion": "1059238733",
+      "telefono": "3122222239"
+    },
+    {
+      "id": 7,
+      "nombre": "felipe ",
+      "edad": 54,
+      "identificacion": "39625422",
+      "telefono": "3122955252"
+    },
+    {
+      "id": 8,
+      "nombre": "3",
+      "edad": 1059,
+      "identificacion": "& C:/Users/juand/AppData/Local/Microsoft/WindowsApps/python3.11.exe \"c:/Users/juand/OneDrive/Desktop/proyecto de programacion/main.py\"",
+      "telefono": "312"
+    },
+    {
+      "id": 9,
+      "nombre": "fercho",
+      "edad": 18,
+      "identificacion": "12345",
+      "telefono": "31015"
+    },
+    {
+      "id": 10,
+      "nombre": "fernando collazos",
+      "edad": 56,
+      "identificacion": "9999",
+      "telefono": "1234"
+    },
+    {
+      "id": 11,
+      "nombre": "CAROLINA",
+      "edad": 18,
+      "identificacion": "3333",
+      "telefono": "5555"
+    }
+  ],
+  "citas": [
+    {
+      "id": 1,
+      "id_paciente": 1059,
+      "fecha": "2025-11-19",
+      "hora": "12-30",
+      "odontologo": "collazos"
+    },
+    {
+      "id": 2,
+      "id_paciente": 1059,
+      "fecha": "2025-11-19",
+      "hora": "12-30",
+      "odontologo": "collazos"
+    },
+    {
+      "id": 3,
+      "id_paciente": 10,
+      "fecha": "2025-11-22",
+      "hora": "12:30",
+      "odontologo": "Cesar Ortega",
+      "salida": "2025-11-22 15:30"
+    },
+    {
+      "id": 4,
+      "id_paciente": 10,
+      "fecha": "2025-11-22",
+      "hora": "15:30",
+      "odontologo": "David Carbajal",
+      "salida": "2025-11-22 18:30"
+    }
+  ],
+  "tratamientos": [],
+  "odontologos": [
+    "Cesar Ortega",
+    "David Carbajal",
+    "Riascos Paz"
+  ]
+}
